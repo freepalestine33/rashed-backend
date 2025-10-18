@@ -1,12 +1,9 @@
 [build]
-  # Directory to publish (relative to root of your repo)
-  publish = "public"
-
   # Directory with your serverless functions
   functions = "netlify/functions"
 
-  # Build command
-  command = "npm run build"
+  # Build command (no build needed for serverless functions)
+  command = "echo 'No build needed'"
 
 [build.environment]
   NODE_VERSION = "16"
