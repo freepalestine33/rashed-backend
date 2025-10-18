@@ -1,4 +1,7 @@
 [build]
+  # Directory to publish (relative to root of your repo)
+  publish = "public"
+
   # Directory with your serverless functions
   functions = "netlify/functions"
 
